@@ -1,0 +1,103 @@
+<section class="bg-gray-100 min-h-screen py-16">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<h1 class="text-5xl font-bold text-center mb-4">
+Meet Our Expert Instructors
+</h1>
+
+<p class="text-center text-gray-500 text-lg mb-12">
+Learn from industry professionals around the world
+</p>
+
+
+<div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+
+
+@for(instructor of instructors; track instructor.name) {
+
+
+<div class="group relative bg-white h-96 rounded-3xl shadow-xl overflow-hidden cursor-pointer">
+
+
+<!-- Front Side -->
+<div class="absolute inset-0 flex flex-col items-center justify-center 
+transition duration-500 group-hover:opacity-0">
+
+<img
+[src]="instructor.image"
+class="w-32 h-32 rounded-full object-cover shadow-lg">
+
+
+<h2 class="text-2xl font-bold mt-6 text-center">
+{{instructor.name}}
+</h2>
+
+
+<p class="text-violet-600 font-semibold mt-2 text-center px-4">
+{{instructor.role}}
+</p>
+
+</div>
+
+
+
+<!-- Hover Content -->
+<div class="absolute inset-0 bg-gradient-to-br 
+from-purple-400 to-violet-600 text-white p-6
+flex flex-col justify-center items-center text-center 
+opacity-0 group-hover:opacity-100 transition duration-500">
+
+
+<h2 class="text-2xl font-bold mb-4">
+{{instructor.name}}
+</h2>
+
+
+<p class="mb-3">
+⭐ {{instructor.rating}} Rating
+</p>
+
+
+<p class="mb-3">
+🏆 {{instructor.experience}}
+</p>
+
+
+<p class="mb-3">
+👨‍🎓 {{instructor.students}}
+</p>
+
+
+<p class="mb-3">
+📚 {{instructor.courses}}
+</p>
+
+
+<p class="text-sm mb-6">
+{{instructor.skills}}
+</p>
+
+
+<button class="bg-white text-purple-700 
+px-5 py-2 rounded-full font-bold hover:scale-105 transition">
+
+View Profile
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+}
+
+</div>
+
+
+</div>
+
+</section>

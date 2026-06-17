@@ -1,0 +1,109 @@
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="h-20 flex items-center justify-between">
+
+      <!-- Logo -->
+      <div class="flex items-center">
+
+        <h1 
+          routerLink="/"
+          class="text-3xl font-bold text-violet-600 cursor-pointer">
+          LearnHub
+        </h1>
+
+      </div>
+
+
+      <!-- Search Box -->
+      <div class="hidden md:flex">
+
+        <input
+          type="text"
+          placeholder="Search courses..."
+          class="w-80 border border-gray-300 rounded-full px-5 py-2 
+          focus:outline-none focus:ring-2 focus:ring-violet-400">
+      
+      </div>
+
+
+      <!-- Navigation Links -->
+      <div class="hidden lg:flex items-center gap-6">
+
+        <a 
+          routerLink="/"
+          class="hover:text-violet-600 font-medium">
+          Home
+        </a>
+
+
+        <a 
+          routerLink="/courses"
+          class="hover:text-violet-600 font-medium">
+          Courses
+        </a>
+
+
+        <a 
+          routerLink="/categories"
+          class="hover:text-violet-600 font-medium">
+          Categories
+        </a>
+
+
+        <a 
+          routerLink="/instructors"
+          class="hover:text-violet-600 font-medium">
+          Instructors
+        </a>
+
+
+        <a 
+          routerLink="/about"
+          class="hover:text-violet-600 font-medium">
+          About
+        </a>
+
+
+        <a 
+          routerLink="/contact"
+          class="hover:text-violet-600 font-medium">
+          Contact
+        </a>
+
+      </div>
+
+
+      <!-- Right Side -->
+<div class="flex items-center gap-3">
+
+  <!-- Notification -->
+  <button class="text-2xl">
+    🔔
+  </button>
+
+
+  <!-- Sign In -->
+  <button
+    routerLink="/login"
+    class="px-5 py-2 border border-violet-500 
+    text-violet-600 rounded-lg font-semibold 
+    hover:bg-blue-50">
+
+    Sign In
+
+  </button>
+
+
+  <!-- Sign Up -->
+  <button
+    routerLink="/register"
+    class="px-5 py-2 bg-violet-500 text-white 
+    rounded-lg font-semibold hover:bg-violet-600">
+
+    Sign Up
+
+  </button>
+
+</div>

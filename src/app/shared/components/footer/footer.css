@@ -1,0 +1,9 @@
+/* Footer Custom Styles */
+
+footer {
+  width: 100%;
+}
+
+footer p {
+  letter-spacing: 0.5px;
+}

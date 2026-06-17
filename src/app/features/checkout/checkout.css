@@ -1,0 +1,20 @@
+input,
+textarea {
+  transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+
+button {
+  transition: 0.3s;
+}
+
+
+button:hover {
+  transform: scale(1.03);
+}
